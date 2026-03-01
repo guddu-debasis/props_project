@@ -1,0 +1,162 @@
+/* 1. Global Reset & Typography */
+@import url('https://fonts.googleapis.com');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f6f6f6; /* Light gray background like the image */
+  color: #1a1a1a;
+  padding: 60px 20px;
+}
+
+/* 2. Responsive Layout Grid */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  justify-items: center;
+}
+
+/* 3. The Card Shell */
+.card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 360px;
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+}
+
+/* 4. Card Header (Logo & Save) */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.logo-container {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%; /* Makes the container a circle */
+  overflow: hidden;    /* CLIPS the rectangular image into the circle */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f3f4f6; /* Default background for transparent logos */
+  border: 1.5px solid #eee;  /* Adds a subtle border like the Google card in your image */
+}
+
+.logo-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Forces the image to fill the entire circle without gaps */
+}
+
+
+
+.save-container {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #999;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.save-container:hover {
+  color: #333;
+}
+
+/* 5. Card Body (Titles & Tags) */
+.company-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.company-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #444;
+}
+
+.posted {
+  font-size: 12px;
+  color: #bbb;
+}
+
+.job-title {
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  letter-spacing: -0.3px;
+}
+
+.tags {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 45px; /* Large gap before footer as seen in image */
+}
+
+.tag {
+  background: #f4f4f4;
+  color: #666;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 11.5px;
+  font-weight: 500;
+}
+
+/* 6. Card Footer (Salary & Button) */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: auto; /* Pushes footer to bottom if content varies */
+}
+
+.salary {
+  font-size: 19px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 2px;
+}
+
+.location {
+  font-size: 12px;
+  color: #bbb;
+}
+
+.apply-btn {
+  background: #1a1a1a;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.apply-btn:hover {
+  background: #333;
+}
